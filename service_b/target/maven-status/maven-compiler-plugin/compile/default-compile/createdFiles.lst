@@ -1,0 +1,6 @@
+com/example/serviceb/controller/CurrencyController.class
+com/example/serviceb/utils/InefficientDataProcessor.class
+com/example/serviceb/dto/CurrencyResponse.class
+com/example/serviceb/ServiceBApplication.class
+com/example/serviceb/dto/HistoricalData.class
+com/example/serviceb/service/CurrencyService.class

@@ -1,0 +1,6 @@
+/home/konstantin/server/service_b/src/main/java/com/example/serviceb/ServiceBApplication.java
+/home/konstantin/server/service_b/src/main/java/com/example/serviceb/dto/CurrencyResponse.java
+/home/konstantin/server/service_b/src/main/java/com/example/serviceb/controller/CurrencyController.java
+/home/konstantin/server/service_b/src/main/java/com/example/serviceb/service/CurrencyService.java
+/home/konstantin/server/service_b/src/main/java/com/example/serviceb/utils/InefficientDataProcessor.java
+/home/konstantin/server/service_b/src/main/java/com/example/serviceb/dto/HistoricalData.java
