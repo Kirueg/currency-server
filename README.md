@@ -9,7 +9,7 @@
 
 ```
 currency-services/
-├── service-a/                    # WebClient клиент (порт 8080)
+├── service-a/
 │   ├── pom.xml
 │   └── src/main/
 │       ├── java/com/example/servicea/
@@ -21,7 +21,7 @@ currency-services/
 │       │   └── ServiceAApplication.java
 │       └── resources/application.yml
 │
-├── service-b/                    # REST-сервис (порт 8081)
+├── service-b/
 │   ├── pom.xml
 │   └── src/main/
 │       ├── java/com/example/serviceb/
@@ -69,27 +69,14 @@ mvn spring-boot:run
 ### Получение курса валют
 
 ```bash
-# Через клиентский сервис (рекомендуется)
-curl "http://localhost:8080/api/rate?from=USD&to=EUR"
-
 # Прямой запрос к серверу
 curl "http://localhost:8081/api/currency/rate?from=USD&to=EUR"
-```
-
-### Проверка здоровья сервисов
-
-```bash
-# Сервис A (клиент)
-curl http://localhost:8080/api/health
-
-# Сервис B (сервер)
-curl http://localhost:8081/api/currency/health
 ```
 
 ### Получение доступных валют
 
 ```bash
-curl "http://localhost:8080/api/rate?from=USD&to=EUR"
+curl "http://localhost:8081/api/currency/rate?from=USD&to=EUR"
 ```
 
 ![example1](screenshots/example1.png)

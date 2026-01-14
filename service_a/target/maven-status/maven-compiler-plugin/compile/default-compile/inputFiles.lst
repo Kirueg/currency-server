@@ -1,3 +1,6 @@
-/home/konstantin/server/service_a/src/main/java/com/example/servicea/config/WebClientConfig.java
-/home/konstantin/server/service_a/src/main/java/com/example/servicea/controller/ApiController.java
-/home/konstantin/server/service_a/src/main/java/com/example/servicea/ServiceAApplication.java
+/home/konstantin/currency-server/service_a/src/main/java/com/example/servicea/service/CurrencyClientService.java
+/home/konstantin/currency-server/service_a/src/main/java/com/example/servicea/controller/CurrencyClientController.java
+/home/konstantin/currency-server/service_a/src/main/java/com/example/servicea/dto/CurrencyRequest.java
+/home/konstantin/currency-server/service_a/src/main/java/com/example/servicea/ServiceAApplication.java
+/home/konstantin/currency-server/service_a/src/main/java/com/example/servicea/filter/WebClientLoggingFilter.java
+/home/konstantin/currency-server/service_a/src/main/java/com/example/servicea/config/WebClientConfig.java
